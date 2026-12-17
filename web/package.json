@@ -87,7 +87,7 @@
         "@storybook/blocks": "^8.0.8",
         "@storybook/manager-api": "^8.1.10",
         "@storybook/web-components": "^8.1.10",
-        "@storybook/web-components-vite": "^8.1.10",
+        "@storybook/web-components-vite": "^8.6.19",
         "@trivago/prettier-plugin-sort-imports": "^4.3.0",
         "@types/chart.js": "^2.9.41",
         "@types/codemirror": "5.60.15",
